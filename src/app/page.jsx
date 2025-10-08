@@ -149,10 +149,11 @@ export default function Home() {
           <CardHeader className="py-3">
             <div className="flex justify-center mb-0">
               <Image
-                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-dark-vxXHSU94HpO7wn7xgpgFf68cUlQqZt.png"
-                alt="GH SOFT Logo"
-                width={160}
-                height={80}
+                src="/logo.svg"
+                alt="ClixDZ.com Logo"
+                width={400}
+                height={120}
+                className='min-h-[120px]'
               />
             </div>
             <CardTitle className="text-2xl font-semibold text-center">Calculateur cout de produit</CardTitle>
@@ -171,12 +172,12 @@ export default function Home() {
             </div>
           </CardContent>
           <CardFooter className="flex flex-col space-y-4">
-            <Card className="w-full bg-blue-600 text-white">
+            <Card className="w-full bg-[#de3c29] text-white">
               <CardContent className="p-4">
                 <h2 className="text-xl font-semibold">Cout réel: {results.coutReel.toLocaleString()} DA</h2>
               </CardContent>
             </Card>
-            <Card className="w-full bg-green-600 text-white">
+            <Card className="w-full bg-[#020428] text-white">
               <CardContent className="p-4">
                 <h2 className="text-xl font-semibold">Prix de vente: {results.prixVente.toLocaleString()} DA</h2>
               </CardContent>
