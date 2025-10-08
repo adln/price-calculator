@@ -1,6 +1,5 @@
 import '../../styles/globals.css'
-import { SpeedInsights } from '@vercel/speed-insights/next';
-import { Analytics } from "@vercel/analytics/next"
+
 import React from 'react';
 
 export const metadata = {
@@ -14,8 +13,7 @@ export default function Layout({ children }) {
     <html>
       <body>
         {children}
-        <SpeedInsights />
-        <Analytics />
+        
       </body>
     </html>
   );
