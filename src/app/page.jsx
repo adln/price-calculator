@@ -110,7 +110,7 @@ export default function Home() {
     const isDefaultField = Object.keys(standardValues).includes(key);
     return (
       <div key={key} className={`mb-4 ${isDefaultField ? 'w-1/2 pr-2' : 'w-full'}`}>
-        <Label htmlFor={key} className="text-sm font-medium text-gray-700 mb-1">
+        <Label htmlFor={key} className="text-sm font-medium text-[#020428] mb-1">
           {label}
         </Label>
         {isDefaultField ? (
@@ -138,13 +138,13 @@ export default function Home() {
   return (
     <div className="min-h-[90vh] bg-gray-100 py-0 flex flex-col justify-center sm:py-5">
       <Head>
-        <title>Product Cost Calculator</title>
-        <meta name="description" content="Calculate product costs and pricing" />
+        <title>Product Cost Calculator - ClixDZ</title>
+        <meta name="description" content="Calculate product costs and pricing for e-commerce" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
       <div className="relative py-3 sm:max-w-xl sm:mx-auto">
-        <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-light-blue-500 shadow-lg transform -skew-y-6 sm:skew-y-0 sm:-rotate-6 sm:rounded-3xl"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-[#020428] to-light-blue-500 shadow-lg transform -skew-y-6 sm:skew-y-0 sm:-rotate-6 sm:rounded-3xl"></div>
         <Card className="relative px-4 py-0 bg-white shadow-lg sm:rounded-3xl sm:p-20 sm:py-10">
           <CardHeader className="py-3">
             <div className="flex justify-center mb-0">
@@ -156,7 +156,7 @@ export default function Home() {
                 className='min-h-[120px]'
               />
             </div>
-            <CardTitle className="text-2xl font-semibold text-center">Calculateur cout de produit</CardTitle>
+            <CardTitle className="text-2xl font-semibold text-center text-[#020428]">Calculateur cout de produit</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="flex flex-wrap -mx-2">
