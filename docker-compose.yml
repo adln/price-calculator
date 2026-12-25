@@ -4,6 +4,10 @@ services:
     image: clixdz-calculator:latest
     container_name: clixdz-calculator
     restart: unless-stopped
+    # Default values shown in the calculator: edit .env, then run
+    # `docker compose up -d` (no rebuild needed).
+    env_file:
+      - .env
     networks:
       - proxy
     # No port published: Nginx Proxy Manager reaches it as clixdz-calculator:3000
