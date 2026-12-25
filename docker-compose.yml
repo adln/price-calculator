@@ -1,0 +1,17 @@
+services:
+  clixdz-calculator:
+    build: .
+    image: clixdz-calculator:latest
+    container_name: clixdz-calculator
+    restart: unless-stopped
+    networks:
+      - proxy
+    # No port published: Nginx Proxy Manager reaches it as clixdz-calculator:3000
+    # Uncomment to test directly on the VPS:
+    # ports:
+    #   - "3005:3000"
+
+networks:
+  proxy:
+    external: true
+    name: npm
